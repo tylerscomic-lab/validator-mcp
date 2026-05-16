@@ -1,5 +1,5 @@
 version: 1
-name: validator-mcp
+name: saas-validator-mcp
 description: SaaS idea validator MCP — validate ideas, find competitors, locate early users, score timing
 runtime: typescript
 entry: server.js
