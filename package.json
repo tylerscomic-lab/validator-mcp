@@ -1,0 +1,13 @@
+{
+  "name": "validator-mcp",
+  "version": "1.0.0",
+  "description": "SaaS idea validator MCP — validate ideas, find competitors, locate early users, score timing",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "groq-sdk": "^1.2.0",
+    "zod": "^4.4.3"
+  }
+}

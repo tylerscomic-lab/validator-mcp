@@ -1,0 +1,15 @@
+version: 1
+name: validator-mcp
+description: SaaS idea validator MCP — validate ideas, find competitors, locate early users, score timing
+runtime: typescript
+entry: server.js
+build:
+  install: npm install
+startCommand:
+  type: http
+  command: node server.js
+  port: 8080
+  healthCheck: /health
+secrets:
+  - name: GROQ_API_KEY
+    required: true
